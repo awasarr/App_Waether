@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body {
+  height: 100%; /* nécessaire pour centrer verticalement */
+  margin: 0;
+}
